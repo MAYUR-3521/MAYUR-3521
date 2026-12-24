@@ -8,9 +8,8 @@
 
 \<h3 align="center">Software Engineer | Backend Engineering | Python | System Design\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8AA9C7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=8AA9C7\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture)" alt="Professional tagline" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8AA9C7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=8AA9C7\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture)" alt="Professional tagline" /> \</p>
+
 
 ---
 
