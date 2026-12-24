@@ -1,93 +1,90 @@
-<!-- Animated Wave Header -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=160&section=header" />
-</p>
+\<!-- Professional Wave Header -->
 
-<h1 align="center">Hi there, I'm Mayur Sandsur 👋</h1>
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=150&section=header](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:243B55\&height=150\&section=header)" />
+\</p>
 
-<h3 align="center">Software Engineer | Backend Development | Python | FastAPI | Django</h3>
+\<h1 align="center">Mayur Sandsur\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Designing+Reliable+APIs+and+Services;Exploring+System+Design+%26+Distributed+Systems" alt="Typing SVG" />
-</p>
+\<h3 align="center">Software Engineer | Backend Engineering | Python | System Design\</h3>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8AA9C7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=8AA9C7\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Backend+Systems;Designing+Reliable+APIs+and+Services;Engineering+Maintainable+Software+Architecture)" alt="Professional tagline" />
+\</p>
 
 ---
 
-## 👨‍💻 About Me
+## Professional Summary
 
-I'm a **Backend Software Engineer with 2 years of experience** building scalable, reliable, and maintainable backend applications using Python and its ecosystem.
+Backend Software Engineer with **2 years of experience** designing, developing, and maintaining scalable backend applications using Python and modern backend frameworks, including FastAPI and Django.
 
-I specialize in designing and developing backend services, building RESTful APIs, implementing system design principles, and solving real-world engineering challenges.
+Experienced in building RESTful APIs, designing backend architecture, implementing system design principles, and developing maintainable software solutions.
 
-I enjoy working on backend architecture, database optimization, application performance, and building systems that are designed to scale.
+Passionate about solving complex engineering problems, improving application performance, and building reliable systems with a strong focus on clean code, scalability, and maintainability.
 
-## 🚀 What I Do
+## Core Competencies
 
-- **Backend Development:** Building scalable backend applications using Python, FastAPI, and Django.
-- **API Development:** Designing and developing robust RESTful APIs and backend services.
-- **System Design:** Applying concepts like modular architecture, scalability, maintainability, and separation of concerns.
-- **Database Engineering:** Working with relational and NoSQL databases, schema design, and query optimization.
-- **Performance & Scalability:** Building efficient applications with a focus on performance and reliability.
-- **Software Architecture:** Writing clean, reusable, maintainable, and production-ready code.
+- **Backend Engineering:** Development of scalable and maintainable backend applications.
+- **API Architecture:** RESTful API design, development, integration, and optimization.
+- **System Design:** Modular architecture, separation of concerns, scalability, and reliability.
+- **Database Engineering:** Relational and NoSQL database design, query optimization, and data modeling.
+- **Performance Optimization:** Efficient application execution, caching, and asynchronous processing.
+- **Software Engineering:** Object-oriented programming, clean code, design patterns, and reusable components.
 
-## 🛠️ Tech Stack
+## Technical Skills
 
-**Languages**
+| Category              | Technologies                                                                                             |
+| --------------------- | -------------------------------------------------------------------------------------------------------- |
+| Programming Languages | Python, SQL                                                                                              |
+| Backend Frameworks    | FastAPI, Django, Django REST Framework                                                                   |
+| Databases             | PostgreSQL, MySQL, MongoDB                                                                               |
+| Caching & Messaging   | Redis, Celery                                                                                            |
+| Development Tools     | Git, GitHub, Postman, Linux                                                                              |
+| Infrastructure        | Docker                                                                                                   |
+| Engineering Concepts  | System Design, REST APIs, OOP, Data Structures, Design Patterns, Microservices, Asynchronous Programming |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+## Technical Expertise
 
-**Backend Frameworks**
+**Backend Development**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+Building API-driven applications with a focus on modularity, maintainability, performance, and scalability.
 
-**Databases & Caching**
+**System Design & Architecture**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+Applying software architecture principles to develop systems that are easier to maintain, extend, and scale.
 
-**Tools & Technologies**
+**Database Design & Optimization**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+Working with relational and NoSQL databases, designing efficient schemas, and optimizing database interactions.
 
-## 🧠 Engineering Interests
+**Application Performance**
 
-- Designing scalable backend architectures.
-- Exploring system design and distributed systems.
-- Building high-performance APIs and services.
-- Understanding database internals and optimization techniques.
-- Exploring cloud technologies and backend infrastructure.
-- Continuously improving software engineering practices.
+Exploring asynchronous execution, caching strategies, background processing, and efficient resource utilization.
 
-## 📊 GitHub Statistics
+## GitHub Overview
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
 
-## 🤝 Let's Connect
+## Professional Interests
 
-<p align="left">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+- Scalable and distributed backend systems
+- Software architecture and system design
+- High-performance API development
+- Database engineering and optimization
+- Cloud-native application development
+- Engineering best practices and design patterns
 
-<p align="center">
-  <i>"Building systems that are not just functional, but scalable, reliable, and maintainable."</i>
-</p>
+## Connect
 
-<!-- Animated Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" />
+\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<i>Engineering reliable systems. Designing for scale. Building for impact.\</i> \</p>
+
+\<!-- Professional Wave Footer -->
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:243B55\&height=90\&section=footer)" />
+\</p>
