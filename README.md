@@ -1,235 +1,130 @@
-<!-- ================= PROFILE HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,50:764BA2,100:F64F59&height=220&section=header&text=Mayur%20Sandsur&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20AI%20%26%20LLM%20%7C%20Cloud&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:2563EB&height=170&section=header&text=Mayur%20Sandsur&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%7C%20AI%20%26%20Cloud&descSize=17&descAlignY=68&descColor=DBEAFE" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Python+Backend+Developer+%F0%9F%90%8D;AI+%26+LLM+Application+Developer+%F0%9F%A4%96;LangChain+%7C+LangGraph+%7C+LangSmith;AWS+Cloud+%7C+DevOps+%7C+CI%2FCD;Building+Scalable+%26+Intelligent+Applications+%F0%9F%9A%80" alt="Typing SVG" />
+Building scalable backend systems | Integrating AI | Engineering reliable applications
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=MAYUR-3521&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/MAYUR-3521?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+![GitHub](https://img.shields.io/badge/GitHub-MAYUR--3521-181717?style=flat-square&logo=github) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin) ![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)
 
 </div>
 
-🌈 About Me
-python
-class SoftwareEngineer:
+Professional Summary
 
-    def __init__(self):
-        self.name = "Mayur Sandsur"
-        self.role = "Software Engineer"
-        self.experience = "2 Years"
+Software Engineer with 2 years of experience in backend development, API engineering, and building scalable software applications using Python and modern frameworks.
 
-        self.languages = ["Python", "JavaScript", "SQL"]
+Experienced in developing RESTful APIs, designing maintainable backend architectures, integrating Large Language Models (LLMs), and building AI-powered applications using LangChain, LangGraph, and LangSmith.
 
-        self.backend = [
-            "FastAPI",
-            "Django",
-            "Django REST Framework"
-        ]
+Hands-on experience with AWS cloud services, frontend technologies, database management, application deployment, and CI/CD tools.
 
-        self.ai_ml = [
-            "LangChain",
-            "LangGraph",
-            "LangSmith",
-            "LLM Integration"
-        ]
+Interested in solving complex engineering problems, designing reliable systems, and combining backend engineering with AI technologies to build practical software solutions.
 
-        self.frontend = [
-            "React",
-            "Vue.js",
-            "HTML",
-            "CSS"
-        ]
-
-        self.cloud = [
-            "AWS IAM",
-            "AWS S3",
-            "AWS EC2",
-            "AWS Database Services"
-        ]
-
-        self.devops = [
-            "Docker",
-            "Jenkins",
-            "GitLab",
-            "Git"
-        ]
-
-    def current_focus(self):
-        return [
-            "Building AI-powered applications",
-            "Designing scalable backend systems",
-            "LLM and Agentic AI integration",
-            "Cloud infrastructure and deployment"
-        ]
-
-
-developer = SoftwareEngineer()
-
-
-💻 Software Engineer with 2 years of experience building backend applications, scalable APIs, and modern software solutions.
-
-🤖 Interested in AI engineering, Large Language Models, and intelligent application development using LangChain, LangGraph, and LangSmith.
-
-☁️ Experienced with AWS services, application deployment, databases, frontend technologies, and CI/CD workflows.
-
-🚀 Passionate about clean architecture, system design, performance optimization, and continuous learning.
-
-🛠️ Tech Stack & Technologies
-🐍 Programming Languages
+Technical Skills
+Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=python,js" height="42" alt="Python and JavaScript"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" height="28"/>
 </p>
 
-⚙️ Backend Development
+Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,django" />
-<img src="https://img.shields.io/badge/Django%20REST-A30000?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=fastapi,django" height="42" alt="FastAPI and Django"/>
+<img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white"/>
 </p>
 
-🤖 AI, LLM & Generative AI
+AI & LLM Engineering
 
 <p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangSmith-8A2BE2?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Generative_AI-FF4B91?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangSmith-6B46C1?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge"/>
 </p>
 
-🎨 Frontend Development
+Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vue,html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vue" height="42" alt="HTML, CSS, React and Vue"/>
 </p>
 
-🗄️ Databases & Caching
+Databases & Caching
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" height="42" alt="PostgreSQL, MySQL, MongoDB and Redis"/>
 </p>
 
-☁️ Cloud & AWS
+Cloud & AWS
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws" />
-<img src="https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_Database_Services-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=aws" height="42" alt="AWS"/>
+<img src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_Database_Services-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
-🚀 DevOps, CI/CD & Tools
+DevOps & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,gitlab,linux,postman" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,gitlab,linux,postman" height="42" alt="Docker, Jenkins, Git, GitHub, GitLab, Linux and Postman"/>
 </p>
 
-💡 Areas of Expertise
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-⚡ Backend Engineering
-RESTful API development
-FastAPI & Django
-Scalable architecture
-Database optimization
-Asynchronous processing
-
-</td>
-<td width="50%" valign="top">
-
-🤖 AI & LLM Engineering
-LLM integration
-LangChain applications
-LangGraph workflows
-LangSmith
-AI-powered applications
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-☁️ Cloud Engineering
-AWS IAM
-Amazon S3
-Amazon EC2
-AWS database services
-Application deployment
-
-</td>
-<td width="50%" valign="top">
-
-🔥 DevOps & Frontend
-Docker
-Jenkins & GitLab
-CI/CD pipelines
-React & Vue.js
-Frontend-backend integration
-
-</td>
-</tr>
-</table>
-
-📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MAYUR-3521&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=15&rank_icon=github" alt="GitHub Stats" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAYUR-3521&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=MAYUR-3521&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub Streak" />
-
-</div>
-
-🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
-
-</div>
-
-🎯 Current Interests
-🤖 Building AI-powered applications with LLMs.
-🔗 Exploring Agentic AI and LangGraph workflows.
-⚡ Designing scalable backend architectures.
-☁️ Exploring AWS cloud infrastructure.
-🚀 Improving CI/CD and deployment workflows.
-🧠 Learning advanced system design and distributed systems.
-🤝 Let's Connect
+Engineering Expertise
+Area	Expertise
+Backend Engineering	Python, FastAPI, Django, REST APIs
+AI & LLM Integration	LangChain, LangGraph, LangSmith, LLM integration
+System Design	Modular architecture, scalability, maintainability
+Database Engineering	PostgreSQL, MySQL, MongoDB, Redis
+Cloud Computing	AWS IAM, S3, EC2, database services
+Frontend Development	JavaScript, React, Vue.js
+DevOps & CI/CD	Docker, Jenkins, GitLab, Git
+Areas of Interest
+AI-powered applications and LLM integration
+Agentic AI and workflow orchestration
+Scalable and distributed backend systems
+Software architecture and system design
+High-performance API development
+Cloud infrastructure and AWS services
+Database optimization and performance engineering
+CI/CD automation and DevOps practices
+GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/MAYUR-3521">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MAYUR-3521&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+</a>
+
+<a href="https://github.com/MAYUR-3521">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAYUR-3521&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</a>
+
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MAYUR-3521&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/MAYUR-3521">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/mayur-sandsur-a8364b37b/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:mayursandsur352@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-💬 Engineering the Future, One Line of Code at a Time.
-
-⭐ Thanks for visiting my profile! Let's build something amazing together.
+Engineering reliable systems. Integrating intelligence. Building for impact.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,50:764BA2,100:F64F59&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:2563EB&height=100&section=footer" width="100%" />
