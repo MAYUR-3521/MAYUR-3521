@@ -1,135 +1,235 @@
-<!-- ==================== HEADER ==================== -->
+<!-- ================= PROFILE HEADER ================= -->
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=150&section=header" width="100%" alt="Header" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,50:764BA2,100:F64F59&height=220&section=header&text=Mayur%20Sandsur&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20AI%20%26%20LLM%20%7C%20Cloud&descAlignY=58&descSize=17" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Python+Backend+Developer+%F0%9F%90%8D;AI+%26+LLM+Application+Developer+%F0%9F%A4%96;LangChain+%7C+LangGraph+%7C+LangSmith;AWS+Cloud+%7C+DevOps+%7C+CI%2FCD;Building+Scalable+%26+Intelligent+Applications+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=MAYUR-3521&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/MAYUR-3521?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+
+</div>
+
+🌈 About Me
+python
+class SoftwareEngineer:
+
+    def __init__(self):
+        self.name = "Mayur Sandsur"
+        self.role = "Software Engineer"
+        self.experience = "2 Years"
+
+        self.languages = ["Python", "JavaScript", "SQL"]
+
+        self.backend = [
+            "FastAPI",
+            "Django",
+            "Django REST Framework"
+        ]
+
+        self.ai_ml = [
+            "LangChain",
+            "LangGraph",
+            "LangSmith",
+            "LLM Integration"
+        ]
+
+        self.frontend = [
+            "React",
+            "Vue.js",
+            "HTML",
+            "CSS"
+        ]
+
+        self.cloud = [
+            "AWS IAM",
+            "AWS S3",
+            "AWS EC2",
+            "AWS Database Services"
+        ]
+
+        self.devops = [
+            "Docker",
+            "Jenkins",
+            "GitLab",
+            "Git"
+        ]
+
+    def current_focus(self):
+        return [
+            "Building AI-powered applications",
+            "Designing scalable backend systems",
+            "LLM and Agentic AI integration",
+            "Cloud infrastructure and deployment"
+        ]
+
+
+developer = SoftwareEngineer()
+
+
+💻 Software Engineer with 2 years of experience building backend applications, scalable APIs, and modern software solutions.
+
+🤖 Interested in AI engineering, Large Language Models, and intelligent application development using LangChain, LangGraph, and LangSmith.
+
+☁️ Experienced with AWS services, application deployment, databases, frontend technologies, and CI/CD workflows.
+
+🚀 Passionate about clean architecture, system design, performance optimization, and continuous learning.
+
+🛠️ Tech Stack & Technologies
+🐍 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-<h1 align="center">Mayur Sandsur</h1>
+⚙️ Backend Development
 
-<h3 align="center">Software Engineer | Backend Engineering | AI & LLM Integration | Cloud Technologies</h3>
-
-<p align="center">
-Building scalable backend systems • Integrating AI-powered solutions • Designing reliable applications
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django" />
+<img src="https://img.shields.io/badge/Django%20REST-A30000?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
-Professional Summary
+🤖 AI, LLM & Generative AI
 
-Software Engineer with 2 years of experience in designing, developing, and maintaining backend applications using Python and modern frameworks, including FastAPI and Django.
-
-Experienced in building RESTful APIs, designing scalable backend architectures, integrating Artificial Intelligence and Large Language Models (LLMs), and developing intelligent applications using LangChain, LangGraph, and LangSmith.
-
-Hands-on experience with AWS cloud services, frontend technologies, database management, and CI/CD pipelines. Familiar with deploying and managing applications using tools such as Jenkins, GitLab, and Docker.
-
-Passionate about solving complex engineering challenges, building AI-powered applications, improving system performance, and developing reliable, scalable, and maintainable software solutions.
-
-Core Competencies
-Backend Engineering: Scalable backend application development using Python, FastAPI, and Django.
-AI & LLM Engineering: LLM integration, AI-powered applications, LangChain, LangGraph, and LangSmith.
-API Development: RESTful API design, development, integration, and optimization.
-System Design: Modular architecture, separation of concerns, scalability, and reliability.
-Cloud Engineering: AWS services, cloud infrastructure, storage, compute, and database services.
-Frontend Development: Interactive user interfaces using JavaScript, React, and Vue.js.
-Database Engineering: Relational and NoSQL database design, data modeling, and query optimization.
-DevOps & CI/CD: Application deployment, automation, and continuous integration using Jenkins and GitLab.
-Technical Skills
-Programming Languages
-
-!Python !JavaScript !SQL
-
-Backend Frameworks
-
-!FastAPI !Django !Django REST Framework
-
-AI, LLM & Generative AI
-
-!LangChain !LangGraph !LangSmith !LLM Integration !Generative AI
-
-Frontend Technologies
-
-!HTML5 !CSS3 !React !Vue.js
-
-Databases & Caching
-
-!PostgreSQL !MySQL !MongoDB !Redis
-
-Cloud & AWS Services
-
-!AWS !AWS IAM !Amazon S3 !Amazon EC2 !AWS Database Services
-
-DevOps, CI/CD & Development Tools
-
-!Docker !Jenkins !GitLab !Git !GitHub !Linux !Postman !Celery
-
-Engineering Expertise
-Backend Architecture & System Design
-
-Developing modular, maintainable, and scalable backend applications using Python frameworks, architectural patterns, and software engineering principles.
-
-AI & LLM Integration
-
-Integrating Large Language Models into applications and developing AI-powered solutions using LangChain, LangGraph, and LangSmith.
-
-Cloud & AWS Engineering
-
-Working with AWS cloud infrastructure and services, including IAM, S3, EC2, and database services for application hosting, storage, access management, and data management.
-
-Frontend Development
-
-Developing interactive user interfaces using JavaScript, React, and Vue.js while integrating frontend applications with backend APIs.
-
-Database Engineering
-
-Designing efficient database schemas, optimizing queries, and improving data access patterns across relational and NoSQL databases.
-
-DevOps & Application Deployment
-
-Working with Docker, Jenkins, and GitLab for application deployment, CI/CD workflows, automation, and development lifecycle management.
-
-Application Performance
-
-Working with caching strategies, asynchronous execution, background processing, and efficient resource utilization to improve application performance.
-
-Engineering Interests
-AI-powered applications and LLM integration
-Agentic AI and workflow orchestration
-Scalable and distributed backend systems
-Software architecture and system design
-High-performance API development
-Cloud computing and AWS infrastructure
-Database engineering and optimization
-CI/CD automation and DevOps practices
-Full-stack application development
-GitHub Overview
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MAYUR-3521&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAYUR-3521&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangSmith-8A2BE2?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-FF4B91?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MAYUR-3521&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,vue,html,css,js" />
 </p>
 
-Connect With Me
+🗄️ Databases & Caching
 
-<p align="center">
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+</p>
+
+☁️ Cloud & AWS
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws" />
+<img src="https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS_Database_Services-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+🚀 DevOps, CI/CD & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,gitlab,linux,postman" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+</p>
+
+💡 Areas of Expertise
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+⚡ Backend Engineering
+RESTful API development
+FastAPI & Django
+Scalable architecture
+Database optimization
+Asynchronous processing
+
+</td>
+<td width="50%" valign="top">
+
+🤖 AI & LLM Engineering
+LLM integration
+LangChain applications
+LangGraph workflows
+LangSmith
+AI-powered applications
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+☁️ Cloud Engineering
+AWS IAM
+Amazon S3
+Amazon EC2
+AWS database services
+Application deployment
+
+</td>
+<td width="50%" valign="top">
+
+🔥 DevOps & Frontend
+Docker
+Jenkins & GitLab
+CI/CD pipelines
+React & Vue.js
+Frontend-backend integration
+
+</td>
+</tr>
+</table>
+
+📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MAYUR-3521&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=15&rank_icon=github" alt="GitHub Stats" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAYUR-3521&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" alt="Top Languages" />
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=MAYUR-3521&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub Streak" />
+
+</div>
+
+🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+
+</div>
+
+🎯 Current Interests
+🤖 Building AI-powered applications with LLMs.
+🔗 Exploring Agentic AI and LangGraph workflows.
+⚡ Designing scalable backend architectures.
+☁️ Exploring AWS cloud infrastructure.
+🚀 Improving CI/CD and deployment workflows.
+🧠 Learning advanced system design and distributed systems.
+🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/MAYUR-3521">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 <a href="https://www.linkedin.com/in/mayur-sandsur-a8364b37b/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:mayursandsur352@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://github.com/MAYUR-3521">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-</p>
 
-<p align="center">
-Engineering reliable systems. Integrating intelligence. Designing for scale. Building for impact.
-</p>
+<br/><br/>
 
-<!-- ==================== FOOTER ==================== -->
+💬 Engineering the Future, One Line of Code at a Time.
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=90&section=footer" width="100%" alt="Footer" />
-</p>
+⭐ Thanks for visiting my profile! Let's build something amazing together.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,50:764BA2,100:F64F59&height=120&section=footer" width="100%" />
